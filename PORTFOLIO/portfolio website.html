@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dave Lorzano | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <div class="logo">Dave</div>
+  <div class="menu-btn" onclick="toggleMenu()">☰</div>
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <button class="toggle" id="modeBtn" onclick="toggleMode()">🌙</button>
+  </nav>
+</header>
+
+<!-- ===== HOME ===== -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <div class="hero-img">
+      <img src="profile.jpg" alt="Dave Lorzano">
+    </div>
+    <h1>Hello, I’m <span>Dave Lorzano</span></h1>
+    <p class="subtitle">
+      Welcome to my Portfolio. I’m <span class="typing" id="typing"></span><br>
+      <span>Based in Philippines</span>
+    </p>
+
+    <div class="socials">
+      <a href="#" title="Twitter">🐦</a>
+      <a href="https://github.com/iTzDeYv" target="_blank">🐙</a>
+      <a href="https://www.linkedin.com/in/dave-lorzano-116905317/" target="_blank">in</a>
+    </div>
+
+    <a href="https://drive.google.com/file/d/1U6OxLLNQdilaXZ9-7wUhL3E0dD9pu4Xr/view?usp=sharing" target="_blank" download class="cv-link">
+  <button class="cv-btn">OPEN CV</button>
+</a>
+
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+  <h2>About Me</h2>
+
+  <div class="about-wrapper">
+    <div class="about-img">
+      <img src="or.JPG" alt="Dave">
+    </div>
+
+    <div>
+      <div class="about-text">
+        <p>
+          I am a passionate web developer with experience in building responsive
+          and user-friendly applications. I enjoy creating systems that solve
+          real-world problems such as inventory management, point-of-sale
+          systems, and accessibility tools.
+        </p>
+      </div>
+
+      <div class="skills-wrapper">
+        <div class="skill">
+          <div class="skill-header"><span>HTML</span><span>9/10</span></div>
+          <div class="progress-bar"><div class="progress" data-width="90%"></div></div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header"><span>CSS</span><span>7/10</span></div>
+          <div class="progress-bar"><div class="progress" data-width="70%"></div></div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header"><span>JavaScript</span><span>7/10</span></div>
+          <div class="progress-bar"><div class="progress" data-width="70%"></div></div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header"><span>Laravel PHP</span><span>8/10</span></div>
+          <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header"><span>WordPress</span><span>8/10</span></div>
+          <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-header"><span>Python</span><span>7/10</span></div>
+          <div class="progress-bar"><div class="progress" data-width="70%"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES / WHAT I DO ===== -->
+<section id="services">
+  <h2>What I Do</h2>
+
+  <p style="max-width:700px;margin:0 auto 60px;text-align:center;line-height:1.7;">
+    I'm a Web Developer, Photoshop Editor and Web Designer, passionate about
+    creating Websites and Logos for my clients.
+  </p>
+
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">💻</div>
+      <h3>Web Development</h3>
+      <p>
+        I build fast, responsive, and secure websites. From custom systems to
+        e-commerce and maintenance, I help bring your ideas to life.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🎨</div>
+      <h3>Photoshop Editor</h3>
+      <p>
+        I create professional logos, banners, and graphics that tell your
+        brand’s story and stand out on social media.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🧩</div>
+      <h3>Web Design</h3>
+      <p>
+        I design clean, user-friendly interfaces focused on usability,
+        accessibility, and great user experience.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="projects-grid">
+    <div class="card">
+      <h3 class="project-title">MHS Inventory System</h3>
+      <p>Laravel-based system to track and manage store inventory. Using Laravel php framework and MySQL database. i made this system for a local business.</p>
+    </div>
+
+    <div class="card">
+      <h3 class="project-title">Currency Identifier</h3>
+      <p>Python app to help visually impaired users identify currency. This was my thesis that I completed for my degree.i use tts and python for this project. CNN for algorithmic processing.</p>
+    </div>
+
+    <div class="card">
+      <h3 class="project-title">POS System (Ongoing)</h3>
+      <p>Sales, inventory, and reporting system. i want to build a complete point-of-sale system for a local business. where the users can create and manage their products and sales of the user business</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <h2>Contact Me</h2>
+
+  <div class="contact-wrapper">
+   
+    <h3>I'd love to discuss how I can help with your next project. Whether you have a question, need a quote, or just want to say hello, please don't hesitate to reach out.</h3>
+
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button class="contact-btn">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer>© 2026 Dave Lorzano</footer>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+/* TYPING EFFECT */
+const texts = ["Laravel Developer", "Web Developer", "Photoshop Editor"];
+let index = 0, charIndex = 0;
+const typingEl = document.getElementById("typing");
+
+function typeText() {
+  if (charIndex < texts[index].length) {
+    typingEl.textContent += texts[index].charAt(charIndex);
+    charIndex++;
+    setTimeout(typeText, 100);
+  } else {
+    setTimeout(eraseText, 1500);
+  }
+}
+
+function eraseText() {
+  if (charIndex > 0) {
+    typingEl.textContent = texts[index].substring(0, charIndex - 1);
+    charIndex--;
+    setTimeout(eraseText, 60);
+  } else {
+    index = (index + 1) % texts.length;
+    setTimeout(typeText, 400);
+  }
+}
+typeText();
+
+/* DARK MODE */
+function toggleMode() {
+  document.body.classList.toggle("light");
+  document.getElementById("modeBtn").textContent =
+    document.body.classList.contains("light") ? "☀️" : "🌙";
+}
+
+/* MOBILE MENU */
+function toggleMenu() {
+  document.getElementById("nav").classList.toggle("show");
+}
+
+/* SCROLL ANIMATIONS */
+const sections = document.querySelectorAll("section");
+const bars = document.querySelectorAll(".progress");
+
+window.addEventListener("scroll", () => {
+  sections.forEach(sec => {
+    if (sec.getBoundingClientRect().top < window.innerHeight - 120) {
+      sec.classList.add("show");
+      if (sec.id === "about") {
+        bars.forEach(bar => bar.style.width = bar.dataset.width);
+      }
+    }
+  });
+});
+
+document.getElementById("home").classList.add("show");
+</script>
+
+</body>
+</html>
